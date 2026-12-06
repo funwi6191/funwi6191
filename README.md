@@ -81,19 +81,6 @@ I believe the best way to grow is to build, share, and collaborate. When I'm not
 
 ---
 
-## 🗄️ Database Skills
-
-I design, build, and query relational databases as a core part of full stack development. My primary database is **MySQL** — I'm comfortable with:
-
-- ✅ Designing normalized schemas from scratch
-- ✅ Writing complex queries — JOINs, subqueries, aggregations
-- ✅ Stored procedures, triggers, and views
-- ✅ Integrating MySQL with Java (JDBC / Spring Data JPA) 
-- ✅ Performance optimization — indexing, query analysis
-- ✅ Managing databases locally and in production environments
-
----
-
 ## 💬 Let's Connect
 
 <div align="center">
