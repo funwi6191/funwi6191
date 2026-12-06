@@ -94,56 +94,6 @@ I design, build, and query relational databases as a core part of full stack dev
 
 ---
 
-## 🚀 What I Build
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3>🌐 Web Applications</h3>
-      <p>Full stack apps from database to deployment. MySQL-backed REST APIs, dynamic frontends, real data — built to actually work in production.</p>
-    </td>
-    <td width="50%">
-      <h3>🎮 Games & Interactive Projects</h3>
-      <p>Building games teaches algorithmic thinking. I explore game logic, state management, and AI behaviour to sharpen core programming skills.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>🤝 Open Source Contributions</h3>
-      <p>I believe in giving back to the community. Contributing to open source helps me learn from great codebases while adding real value.</p>
-    </td>
-  </tr>
-</table>
-
----
-
-## 📈 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=funwi6191&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6AD3F7&icon_color=f59e0b&text_color=e5e7eb" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=funwi6191&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6AD3F7&text_color=e5e7eb" height="165"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=funwi6191&theme=tokyonight&hide_border=true&background=0d1117&stroke=6AD3F7&ring=f59e0b&fire=f59e0b&currStreakLabel=6AD3F7" width="60%"/>
-
-</div>
-
----
-
-## 🌱 Currently
-
-- 🔨 Building a **full stack Ballon d'Or voting system** with Spring Boot + MySQL + real football API data
-- 📱 Learning **Flutter** for cross-platform mobile development
-- 🧠 Deepening my understanding of **data structures & algorithms** in C++
-- 🗄️ Exploring **advanced MySQL** — query optimization and database design patterns
-- 🌍 Looking for **collaborators** on interesting open source projects
-
----
-
 ## 💬 Let's Connect
 
 <div align="center">
