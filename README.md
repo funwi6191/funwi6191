@@ -21,12 +21,9 @@ developer = {
     "Name":       "Funwi Checy",
     "Role":       "Full Stack Developer",
     "Based_in":   "South Africa 🇿🇦",
-    "Languages":  ["C++", "Java", "JavaScript", "TypeScript"],
-    "Databases":  ["MySQL", "PostgreSQL"],
     "Learning":   ["System Design", "Cloud Architecture", "AI/ML"],
     "Building":   ["Web Apps", "Games", "Automation Tools"],
     "Open_to":    ["Freelance", "Collaborations", "Open Source"],
-    "Fun_fact":   "I debug with print statements and I'm not sorry 😅"
 }
 ```
 
@@ -46,6 +43,8 @@ I believe the best way to grow is to build, share, and collaborate. When I'm not
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-3178C6?style=for-the-badge&logo=D\dart&logoColor=white)
+
 
 **Frontend**
 
@@ -95,8 +94,6 @@ I'm always open to discussing projects, ideas, or opportunities. Whether you wan
 ---
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
 
 <sub>⭐ If you find any of my projects useful, a star means a lot — it keeps me building!</sub>
 
