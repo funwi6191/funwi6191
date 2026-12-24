@@ -43,7 +43,8 @@ I believe the best way to grow is to build, share, and collaborate. When I'm not
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-3178C6?style=for-the-badge&logo=D\dart&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-3178C6?style=for-the-badge&logo=D\kotlin&logoColor=white)
+
 
 
 **Frontend**
@@ -51,6 +52,7 @@ I believe the best way to grow is to build, share, and collaborate. When I'm not
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-3178C6?style=for-the-badge&logo=D\dart&logoColor=white)
 
 
 **Backend**
